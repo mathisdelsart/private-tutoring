@@ -21,7 +21,7 @@ export default function Footer({ nom, ville, email, whatsapp }: FooterProps) {
 
   const contactLinks = [
     { icon: WhatsAppIcon, label: 'WhatsApp', href: `https://wa.me/${whatsapp}`, external: true },
-    { icon: MessageSquare, label: '+32 468.38.63.54', href: `sms:+${whatsapp}`, external: false },
+    { icon: MessageSquare, label: '+32 460.96.71.82', href: `sms:+${whatsapp}`, external: false },
     { icon: Mail, label: email, href: `mailto:${email}`, external: false },
   ]
 

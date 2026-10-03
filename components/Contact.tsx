@@ -19,7 +19,7 @@ export default function Contact({ email, whatsapp, nom }: ContactProps) {
   const { t } = useLanguage()
   // Writing directly is the lightest way in, so it is the one on screen first
   const [mode, setMode] = useState<'form' | 'direct'>('direct')
-  const phoneDisplay = '+32 468.38.63.54'
+  const phoneDisplay = '+32 460.96.71.82'
   const whatsappText = t.contact.directWhatsappText.replace('{nom}', nom)
   const whatsappLink = `https://wa.me/${whatsapp}?text=${encodeURIComponent(whatsappText)}`
   const emailLink = `mailto:${email}?subject=${encodeURIComponent(t.contact.directEmailSubject)}`
