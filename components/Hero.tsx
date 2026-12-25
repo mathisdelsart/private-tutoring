@@ -73,7 +73,7 @@ export default function Hero({ nom, moyenne, moyenneSur }: HeroProps) {
                 </div>
                 <div className="card p-3 sm:p-4 text-center hover:scale-105 transition-transform duration-300">
                   <Counter
-                    value={3}
+                    value={4}
                     prefix="+"
                     duration={1000}
                     className="block text-2xl sm:text-3xl font-extrabold gradient-text mb-0.5 tabular-nums"
